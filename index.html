@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Junior EZOUN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: #020617;
+        }
+        .soft-glow {
+            box-shadow: 0 25px 80px rgba(59, 130, 246, 0.18);
+        }
+    </style>
+</head>
+<body class="bg-[#020617] text-white">
+    <div class="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(59,130,246,0.22),_transparent_30%),radial-gradient(circle_at_top_right,_rgba(139,92,246,0.18),_transparent_18%),#020617]">
+        <header class="border-b border-white/10 px-6 py-5 backdrop-blur-xl md:px-16 lg:px-28">
+            <div class="mx-auto flex max-w-7xl items-center justify-between gap-6">
+                <div class="text-xl font-black tracking-[0.32em] text-blue-400">JUNIOR</div>
+                <nav class="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+                    <a href="#about" class="transition hover:text-white">À propos</a>
+                    <a href="#skills" class="transition hover:text-white">Compétences</a>
+                    <a href="#projects" class="transition hover:text-white">Projets</a>
+                    <a href="#contact" class="transition hover:text-white">Contact</a>
+                </nav>
+                <a href="./CV_Junior_Ezoun.pdf" download class="rounded-full border border-blue-400/30 bg-blue-500/10 px-5 py-2 text-sm text-blue-300 transition hover:border-blue-400 hover:bg-blue-500/20 hover:text-white">
+                    Télécharger CV
+                </a>
+            </div>
+        </header>
+
+        <main class="mx-auto max-w-7xl px-6 py-16 md:px-16 lg:px-28">
+            <section class="relative overflow-hidden rounded-[40px] border border-white/10 bg-white/5 p-8 shadow-2xl shadow-blue-500/5 backdrop-blur-xl md:p-14">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.22),_transparent_20%),radial-gradient(circle_at_bottom_right,_rgba(139,92,246,0.18),_transparent_18%)] opacity-70"></div>
+                <div class="relative grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
+                    <div class="max-w-2xl">
+                        <span class="inline-flex rounded-full bg-blue-500/10 px-4 py-2 text-sm uppercase tracking-[0.35em] text-blue-300">
+                            Portfolio Professionnel</span>
+                        <h1 class="mt-8 text-5xl font-black tracking-tight text-white sm:text-6xl lg:text-7xl">
+                            Bonjour, je suis <span class="text-blue-400">Junior Ezoun</span>
+                        </h1>
+                        <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+                            Développeur Web & Mobile spécialisé en Flutter, Firebase et interfaces modernes. Je transforme des idées en expériences digitales fluides, performantes et accessibles.
+                        </p>
+                        <div class="mt-10 flex flex-wrap gap-4">
+                            <a href="#projects" class="rounded-3xl bg-blue-500 px-7 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-white transition hover:bg-blue-400">
+                                Voir mes projets
+                            </a>
+                            <a href="./CV_Junior_Ezoun.pdf" download class="rounded-3xl border border-slate-600/80 bg-white/5 px-7 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-slate-200 transition hover:border-white/40 hover:bg-white/10">
+                                Télécharger mon CV
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative mx-auto flex h-full max-w-md items-center justify-center">
+                        <div class="relative h-[420px] w-[420px] rounded-[45px] border border-white/10 bg-gradient-to-br from-slate-900/80 to-slate-950/90 p-8 shadow-soft-glow">
+                            <div class="absolute -top-8 -right-8 h-28 w-28 rounded-full bg-blue-500/30 blur-3xl"></div>
+                            <div class="absolute -bottom-10 -left-10 h-28 w-28 rounded-full bg-purple-500/20 blur-3xl"></div>
+                            <div class="flex h-full flex-col items-center justify-center rounded-[36px] border border-white/10 bg-slate-950/80 text-center backdrop-blur-xl p-8">
+                                <div class="flex h-28 w-28 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-cyan-400 text-5xl font-black text-slate-950">
+                                    J
+                                </div>
+                                <h2 class="mt-8 text-3xl font-bold text-white">Junior EZOUN</h2>
+                                <p class="mt-3 text-slate-400">Développeur Web & Mobile</p>
+                                <div class="mt-8 flex flex-wrap justify-center gap-3">
+                                    <span class="rounded-full bg-blue-500/20 px-4 py-2 text-sm text-blue-300">Flutter</span>
+                                    <span class="rounded-full bg-purple-500/20 px-4 py-2 text-sm text-purple-300">Firebase</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="mt-20 grid gap-10 lg:grid-cols-[1fr_0.95fr] lg:gap-14">
+                <div class="rounded-[35px] border border-white/10 bg-white/5 p-10 backdrop-blur-xl shadow-soft-glow">
+                    <h2 class="text-4xl font-bold text-blue-400">À propos</h2>
+                    <p class="mt-6 text-lg leading-8 text-slate-300">
+                        Étudiant en Mathématiques Informatique à l’UCAO-UUT. Je développe des applications web et mobiles modernes, fluides et accessibles. Mes projets combinent design soigné, architecture technique solide et expérience utilisateur innovante.
+                    </p>
+                    <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-3xl bg-[#0b101a] p-5">
+                            <p class="text-sm uppercase tracking-[0.28em] text-slate-500">Disponibilité</p>
+                            <p class="mt-3 text-lg font-semibold text-white">Immédiate</p>
+                        </div>
+                        <div class="rounded-3xl bg-[#0b101a] p-5">
+                            <p class="text-sm uppercase tracking-[0.28em] text-slate-500">Langues</p>
+                            <p class="mt-3 text-lg font-semibold text-white">Français, Anglais</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid gap-4 sm:grid-cols-2">
+                    <div class="rounded-3xl border border-white/10 bg-black/30 p-6">
+                        <p class="text-sm uppercase tracking-[0.24em] text-slate-400">Études</p>
+                        <p class="mt-3 text-xl font-semibold text-white">UCAO-UUT</p>
+                        <p class="mt-2 text-slate-400">Mathématiques Informatique</p>
+                    </div>
+                    <div class="rounded-3xl border border-white/10 bg-black/30 p-6">
+                        <p class="text-sm uppercase tracking-[0.24em] text-slate-400">Intérêts</p>
+                        <p class="mt-3 text-xl font-semibold text-white">UI/UX, Mobile, Backend</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="mt-20">
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+                    <div>
+                        <h2 class="text-4xl font-bold text-blue-400">Compétences</h2>
+                        <p class="mt-2 max-w-xl text-slate-400">Technologies et outils que j'utilise pour créer des applications robustes et élégantes.</p>
+                    </div>
+                    <div class="rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-300">
+                        12+ compétences maîtrisées
+                    </div>
+                </div>
+                <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    <div class="rounded-[28px] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <h3 class="text-xl font-semibold text-white">Flutter</h3>
+                        <p class="mt-3 text-slate-400">Apps mobiles cross-platform avec une interface fluide.</p>
+                    </div>
+                    <div class="rounded-[28px] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <h3 class="text-xl font-semibold text-white">Firebase</h3>
+                        <p class="mt-3 text-slate-400">Authentification, base de données et hébergement cloud.</p>
+                    </div>
+                    <div class="rounded-[28px] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <h3 class="text-xl font-semibold text-white">HTML & CSS</h3>
+                        <p class="mt-3 text-slate-400">Design responsive et interfaces modernes.</p>
+                    </div>
+                    <div class="rounded-[28px] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <h3 class="text-xl font-semibold text-white">Java & Dart</h3>
+                        <p class="mt-3 text-slate-400">Logique métier solide et applications performantes.</p>
+                    </div>
+                    <div class="rounded-[28px] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <h3 class="text-xl font-semibold text-white">Figma</h3>
+                        <p class="mt-3 text-slate-400">Prototypage rapide et design d'expérience utilisateur.</p>
+                    </div>
+                    <div class="rounded-[28px] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <h3 class="text-xl font-semibold text-white">Git</h3>
+                        <p class="mt-3 text-slate-400">Collaboration et versionnement propre.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="mt-20">
+                <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+                    <div>
+                        <h2 class="text-4xl font-bold text-blue-400">Projets récents</h2>
+                        <p class="mt-2 max-w-xl text-slate-400">Quelques réalisations récentes avec un focus sur l'expérience utilisateur et la performance.</p>
+                    </div>
+                    <span class="rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-300">Focus mobile-first</span>
+                </div>
+                <div class="mt-10 grid gap-6 lg:grid-cols-3">
+                    <article class="group rounded-[36px] border border-white/10 bg-white/5 p-8 shadow-soft-glow transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <div class="mb-6 h-40 rounded-3xl bg-gradient-to-br from-blue-500/20 to-indigo-500/10"></div>
+                        <h3 class="text-2xl font-bold text-white">PIS Solution COV-e</h3>
+                        <p class="mt-4 text-slate-400">Application de covoiturage moderne avec GPS, cartes interactives et réservation de trajets.</p>
+                        <div class="mt-6 flex items-center gap-3 text-sm text-blue-300">
+                            <span class="rounded-full bg-blue-500/10 px-3 py-2">Mobile</span>
+                            <span class="rounded-full bg-blue-500/10 px-3 py-2">GPS</span>
+                        </div>
+                    </article>
+                    <article class="group rounded-[36px] border border-white/10 bg-white/5 p-8 shadow-soft-glow transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <div class="mb-6 h-40 rounded-3xl bg-gradient-to-br from-purple-500/20 to-pink-500/10"></div>
+                        <h3 class="text-2xl font-bold text-white">Application Mobile Flutter</h3>
+                        <p class="mt-4 text-slate-400">Application connectée à Firebase, dotée d'une interface fluide et d'une expérience utilisateur réactive.</p>
+                        <div class="mt-6 flex items-center gap-3 text-sm text-purple-300">
+                            <span class="rounded-full bg-purple-500/10 px-3 py-2">Flutter</span>
+                            <span class="rounded-full bg-purple-500/10 px-3 py-2">Firebase</span>
+                        </div>
+                    </article>
+                    <article class="group rounded-[36px] border border-white/10 bg-white/5 p-8 shadow-soft-glow transition hover:-translate-y-1 hover:border-blue-400/40">
+                        <div class="mb-6 h-40 rounded-3xl bg-gradient-to-br from-cyan-500/20 to-slate-500/10"></div>
+                        <h3 class="text-2xl font-bold text-white">Site Web Responsive</h3>
+                        <p class="mt-4 text-slate-400">Site moderne et responsive conçu avec HTML, CSS et une expérience utilisateur optimisée.</p>
+                        <div class="mt-6 flex items-center gap-3 text-sm text-cyan-300">
+                            <span class="rounded-full bg-cyan-500/10 px-3 py-2">Web</span>
+                            <span class="rounded-full bg-cyan-500/10 px-3 py-2">Responsive</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="mt-20 grid gap-8 lg:grid-cols-2">
+                <div class="rounded-[35px] border border-white/10 bg-white/5 p-10 backdrop-blur-xl shadow-soft-glow">
+                    <h2 class="text-4xl font-bold text-blue-400">Formation</h2>
+                    <div class="mt-8 space-y-6">
+                        <div class="rounded-3xl border border-white/10 bg-black/30 p-6">
+                            <h3 class="text-2xl font-bold text-white">UCAO-UUT</h3>
+                            <p class="mt-2 text-blue-300">Développement d'Application • 2025 - 2026</p>
+                        </div>
+                        <div class="rounded-3xl border border-white/10 bg-black/30 p-6">
+                            <h3 class="text-2xl font-bold text-white">UCAO-UUT</h3>
+                            <p class="mt-2 text-blue-300">Mathématiques Informatique • 2024 - 2025</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="contact" class="rounded-[35px] border border-blue-500/20 bg-gradient-to-br from-blue-500/10 to-purple-500/10 p-10 backdrop-blur-xl shadow-soft-glow">
+                    <h2 class="text-4xl font-bold text-white">Contact</h2>
+                    <p class="mt-4 max-w-xl text-slate-300">Disponible pour des projets freelance, des stages ou des collaborations full-stack. Parlons de votre prochaine idée digitale.</p>
+                    <div class="mt-8 grid gap-5 sm:grid-cols-2">
+                        <div class="rounded-3xl bg-black/30 p-6">
+                            <p class="text-sm uppercase tracking-[0.28em] text-slate-400">Localisation</p>
+                            <p class="mt-3 text-xl font-semibold text-white">Lomé - Togo</p>
+                        </div>
+                        <div class="rounded-3xl bg-black/30 p-6">
+                            <p class="text-sm uppercase tracking-[0.28em] text-slate-400">Email</p>
+                            <p class="mt-3 text-xl font-semibold text-white break-all">juniorezoun7gmail.com</p>
+                        </div>
+                        <div class="rounded-3xl bg-black/30 p-6">
+                            <p class="text-sm uppercase tracking-[0.28em] text-slate-400">Téléphone</p>
+                            <p class="mt-3 text-xl font-semibold text-white">91224890</p>
+                        </div>
+                        <div class="rounded-3xl bg-black/30 p-6">
+                            <p class="text-sm uppercase tracking-[0.28em] text-slate-400">CV</p>
+                            <a href="./CV_Junior_Ezoun.pdf" download class="mt-3 inline-flex rounded-2xl bg-blue-500/20 px-4 py-2 text-sm font-semibold text-blue-200 transition hover:bg-blue-500/30">Télécharger CV</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="border-t border-white/10 px-6 py-8 text-center text-slate-500 md:px-16 lg:px-28">
+            © 2026 Junior EZOUN • Portfolio Développeur Web & Mobile
+        </footer>
+    </div>
+</body>
+</html>
